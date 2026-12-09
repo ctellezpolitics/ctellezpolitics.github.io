@@ -9,6 +9,7 @@
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
   {{ with .OutputFormats.Get "RSS" }}
     <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
   {{ end }}
@@ -27,7 +28,6 @@
         {{ end }}
       </nav>
     </header>
-
     <nav class="main-nav" aria-label="{{ i18n "main_navigation" }}">
       <a href="{{ site.Home.RelPermalink }}">{{ i18n "nav_home" }}</a>
       <a href="{{ "posts/" | relLangURL }}">{{ i18n "nav_writings" }}</a>
@@ -38,7 +38,6 @@
     <main id="main" class="main-content">
       {{ block "main" . }}{{ end }}
     </main>
-
     <footer class="site-footer">
       <p>© {{ now.Year }} Claudio Téllez</p>
       <p>{{ i18n "footer_note" }}</p>

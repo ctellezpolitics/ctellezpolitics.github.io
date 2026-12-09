@@ -1,0 +1,81 @@
+/* Recent writings, pagination, and complete archive */
+.listing-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin: 0 0 1.25rem;
+}
+.listing-toolbar p {
+  margin: 0;
+  color: var(--subtle);
+  font-size: .78rem;
+}
+.pagination {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+.pagination-side-right { text-align: right; }
+.pagination-link {
+  color: var(--accent-bright);
+  font-size: .82rem;
+  font-weight: 600;
+}
+.pagination-status {
+  color: var(--subtle);
+  font-size: .75rem;
+  white-space: nowrap;
+}
+.archive-back { margin: 0 0 2rem; }
+.archive-year { margin: 3.2rem 0 0; }
+.archive-year h2 {
+  margin: 0 0 1rem;
+  color: var(--accent-bright);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+.archive-list { border-top: 1px solid var(--line); }
+.archive-item {
+  display: grid;
+  grid-template-columns: minmax(7rem, 9rem) minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 1rem;
+  padding: .95rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.archive-item time,
+.archive-category {
+  color: var(--subtle);
+  font-size: .75rem;
+}
+.archive-item a {
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.08rem;
+}
+.archive-item a:hover { color: var(--accent-bright); }
+.archive-category { text-align: right; }
+@media (max-width: 700px) {
+  .listing-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .65rem;
+  }
+  .pagination { grid-template-columns: 1fr 1fr; }
+  .pagination-status {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .pagination-side-right { grid-column: 2; grid-row: 2; }
+  .archive-item {
+    grid-template-columns: 1fr;
+    gap: .2rem;
+  }
+  .archive-category { text-align: left; }
+}

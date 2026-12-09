@@ -8,16 +8,14 @@
     <a class="text-link text-link-muted" href="{{ "working-papers/" | relLangURL }}">{{ i18n "explore_working_papers" }} <span aria-hidden="true">↗</span></a>
   </div>
 </section>
-
 <section class="latest-section">
   <div class="section-heading">
     <div>
       <p class="eyebrow">{{ i18n "recent_eyebrow" }}</p>
       <h2>{{ i18n "recent_title" }}</h2>
     </div>
-    <a class="small-link" href="{{ "posts/" | relLangURL }}">{{ i18n "all_writings" }} <span aria-hidden="true">→</span></a>
+    <a class="small-link" href="{{ "archive/" | relLangURL }}">{{ i18n "all_writings" }} <span aria-hidden="true">→</span></a>
   </div>
-
   {{ $posts := where site.RegularPages "Section" "posts" }}
   {{ $posts = sort $posts "Date" "desc" }}
   {{ if gt (len $posts) 0 }}
