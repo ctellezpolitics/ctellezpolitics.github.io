@@ -1,9 +1,11 @@
 +++
-title = "Acerca de mí"
-description = "Trayectoria académica y campos de investigación."
+title = "El autor"
 +++
-Soy investigador en las áreas de Teoría Política y Teoría de las Relaciones Internacionales. Mi formación académica incluye un doctorado y una maestría en Relaciones Internacionales, licenciaturas en Relaciones Internacionales y Matemáticas, además de un MBA en Gestión del Comercio Exterior y Negocios Internacionales.
 
-Mi agenda de investigación se concentra en los fundamentos políticos, epistemológicos e institucionales del orden global, con especial interés en las relaciones entre poder, soberanía, Estado, colonialidad y autonomía colectiva.
+Doctor, magíster y licenciado en Relaciones Internacionales, con licenciatura también en Matemáticas. Mi trayectoria académica y de investigación se concentra en los campos de la Teoría Política, la Teoría de las Relaciones Internacionales y la Teoría de Juegos, con especial interés en los fundamentos filosóficos, relacionales, institucionales y estratégicos de la vida política y social.
 
-Este sitio es un espacio para publicar ensayos, investigaciones, working papers y reflexiones dirigidas a distintos públicos y comunidades intelectuales.
+Desarrollo investigaciones sobre la constitución histórica de las instituciones fundamentales y de los órdenes políticos; sobre las relaciones entre poder, soberanía, Estado y colonialidad; y sobre las dinámicas de interdependencia, dependencia y asimetría en la política internacional. Dedico particular atención a las relaciones de interdependencia estratégica entre actores, a la modelización formal de problemas políticos e institucionales y a los procesos de cooperación, conflicto y transformación de las estructuras que organizan la vida social y política. Trabajo también en temas como gobernanza digital, defensa cognitiva y política exterior brasileña.
+
+Mi perspectiva teórica articula la reflexión filosófica y la investigación empíricamente orientada en una tradición crítica, reflexiva e interdisciplinaria. Tengo especial interés en el desarrollo de una teoría crítica de la autonomía fundada en la relacionalidad, orientada a la comprensión de cómo se constituyen las relaciones de interdependencia, cómo determinadas configuraciones producen dependencias y asimetrías, y cómo estas relaciones condicionan las posibilidades de acción y autodeterminación de los actores individuales y colectivos. Busco investigar estas dinámicas tanto en sus fundamentos históricos e institucionales como mediante el análisis estratégico, la formalización teórica y la investigación empírica, examinando asimismo las condiciones de transformación de las relaciones y estructuras que condicionan la vida colectiva.
+
+Busco, así, combinar rigor conceptual, elaboración filosófica, formalización teórica e investigación empírica, integrando el análisis de las relaciones estratégicas con una preocupación crítica y emancipadora por las posibilidades de autonomía y transformación de las sociedades.

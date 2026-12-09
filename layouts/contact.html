@@ -1,0 +1,41 @@
+{{ define "main" }}
+<article class="article-page contact-page">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+
+  <form class="contact-form" action="https://formsubmit.co/tellez.ca@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="{{ i18n "contact_email_subject" }}">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="{{ "contact/thanks/" | absLangURL }}">
+
+    <div class="contact-honeypot" aria-hidden="true">
+      <label for="contact-website">Leave this field empty</label>
+      <input type="text" id="contact-website" name="_honey" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="contact-form-grid">
+      <div class="form-field">
+        <label for="contact-name">{{ i18n "contact_name" }}</label>
+        <input type="text" id="contact-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="form-field">
+        <label for="contact-email">{{ i18n "contact_email" }}</label>
+        <input type="email" id="contact-email" name="email" autocomplete="email" required>
+      </div>
+      <div class="form-field form-field-full">
+        <label for="contact-subject">{{ i18n "contact_subject" }}</label>
+        <input type="text" id="contact-subject" name="subject" required>
+      </div>
+      <div class="form-field form-field-full">
+        <label for="contact-message">{{ i18n "contact_message" }}</label>
+        <textarea id="contact-message" name="message" rows="9" required></textarea>
+      </div>
+    </div>
+
+    <p class="contact-privacy">{{ i18n "contact_privacy_note" }} <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a>.</p>
+    <button class="contact-submit" type="submit">{{ i18n "contact_submit" }} <span aria-hidden="true">→</span></button>
+  </form>
+</article>
+{{ end }}

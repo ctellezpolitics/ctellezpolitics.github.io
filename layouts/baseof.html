@@ -9,7 +9,7 @@
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
-  <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/contact.css" | relURL }}">
   {{ with .OutputFormats.Get "RSS" }}
     <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
   {{ end }}
@@ -33,6 +33,7 @@
       <a href="{{ "posts/" | relLangURL }}">{{ i18n "nav_writings" }}</a>
       <a href="{{ "about/" | relLangURL }}">{{ i18n "nav_about" }}</a>
       <a href="{{ "working-papers/" | relLangURL }}">{{ i18n "nav_working_papers" }}</a>
+      <a href="{{ "contact/" | relLangURL }}">{{ i18n "nav_contact" }}</a>
     </nav>
 
     <main id="main" class="main-content">
