@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="listing-page">
+  <header class="page-header">
+    <p class="eyebrow">{{ if eq .Section "posts" }}{{ i18n "writing_section_label" }}{{ else if eq .Section "working-papers" }}{{ i18n "research_section_label" }}{{ else }}{{ i18n "publication_label" }}{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  <div class="prose section-intro">{{ .Content }}</div>
+
+  {{ $pages := sort (where .Pages "Kind" "page") "Date" "desc" }}
+  {{ if gt (len $pages) 0 }}
+    <div class="post-list">
+      {{ range $pages }}
+        <article class="post-preview">
+          {{ if eq .Section "working-papers" }}
+            <p class="post-meta">{{ i18n "working_paper_label" }}{{ with .Params.year }} <span>·</span> {{ . }}{{ end }}</p>
+          {{ else }}
+            <p class="post-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>{{ with .Params.category }}<span>·</span><span>{{ . }}</span>{{ end }}</p>
+          {{ end }}
+          <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+          {{ with .Description }}<p class="post-summary">{{ . }}</p>{{ else }}<p class="post-summary">{{ .Summary | plainify | htmlUnescape | truncate 220 }}</p>{{ end }}
+          {{ if .Params.pdf_url }}<p class="small-link">{{ i18n "pdf_available" }}</p>{{ end }}
+        </article>
+      {{ end }}
+    </div>
+  {{ else }}
+    <p class="empty-state">{{ if eq .Section "working-papers" }}{{ i18n "no_papers_yet" }}{{ else }}{{ i18n "no_posts_yet" }}{{ end }}</p>
+  {{ end }}
+</section>
+{{ end }}

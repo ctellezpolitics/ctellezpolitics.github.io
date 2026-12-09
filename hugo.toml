@@ -1,0 +1,37 @@
+baseURL = "https://claudiotellez.github.io/"
+title = "Claudio Téllez"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+timeZone = "America/Sao_Paulo"
+summaryLength = 45
+
+[caches]
+  [caches.images]
+    dir = ":cacheDir/images"
+
+[params]
+  author = "Claudio Téllez"
+  description = "Political theory and international relations: critical research on power, sovereignty, autonomy and global order."
+
+[languages]
+  [languages.en]
+    label = "English"
+    locale = "en-US"
+    title = "Claudio Téllez | Political Theory and International Relations"
+    contentDir = "content/en"
+    weight = 1
+
+  [languages.pt-br]
+    label = "Português"
+    locale = "pt-BR"
+    title = "Claudio Téllez | Teoria Política e Relações Internacionais"
+    contentDir = "content/pt-br"
+    weight = 2
+
+  [languages.es]
+    label = "Español"
+    locale = "es-ES"
+    title = "Claudio Téllez | Teoría Política y Relaciones Internacionales"
+    contentDir = "content/es"
+    weight = 3

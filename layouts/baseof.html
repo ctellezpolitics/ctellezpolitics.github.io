@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction "ltr" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a20">
+  <meta name="author" content="{{ site.Params.author }}">
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  {{ with .OutputFormats.Get "RSS" }}
+    <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">
+  {{ end }}
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ i18n "skip_to_content" }}</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }} — {{ i18n "home" }}">
+        <span class="brand-name">CLAUDIO TÉLLEZ</span>
+        <span class="brand-subtitle">{{ i18n "site_subtitle" }}</span>
+      </a>
+      <nav class="language-nav" aria-label="{{ i18n "language_navigation" }}">
+        {{ range hugo.Sites }}
+          <a href="{{ .Home.RelPermalink }}" lang="{{ .Language.Locale }}"{{ if eq .Language.Name site.Language.Name }} aria-current="page" class="is-active"{{ end }}>{{ .Language.Label }}</a>
+        {{ end }}
+      </nav>
+    </header>
+
+    <nav class="main-nav" aria-label="{{ i18n "main_navigation" }}">
+      <a href="{{ site.Home.RelPermalink }}">{{ i18n "nav_home" }}</a>
+      <a href="{{ "posts/" | relLangURL }}">{{ i18n "nav_writings" }}</a>
+      <a href="{{ "about/" | relLangURL }}">{{ i18n "nav_about" }}</a>
+      <a href="{{ "working-papers/" | relLangURL }}">{{ i18n "nav_working_papers" }}</a>
+    </nav>
+
+    <main id="main" class="main-content">
+      {{ block "main" . }}{{ end }}
+    </main>
+
+    <footer class="site-footer">
+      <p>© {{ now.Year }} Claudio Téllez</p>
+      <p>{{ i18n "footer_note" }}</p>
+    </footer>
+  </div>
+</body>
+</html>
